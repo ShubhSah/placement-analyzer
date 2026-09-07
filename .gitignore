@@ -4,3 +4,4 @@ client/node_modules/
 client/build/
 *.log
 .DS_Store
+placement_tracker_backup.sql
